@@ -7,6 +7,12 @@ Incluye:
 - Gestión de productos e inventario (lotes y ajustes)
 - Visualización de métricas (ventas y reservas)
 
+## Recorrido por el panel
+
+Este cliente Angular consume la [API de Tienda Sana](https://github.com/MiguelA05/tienda-sana-backend). Para revisar el flujo de inventario, prepara el backend con productos de prueba y una cuenta administrativa. Copia [.env.example](.env.example) a `.env` y ajusta las direcciones de autenticación y de los servicios a tu entorno.
+
+Desde la raíz, ejecuta `npm ci` y `npm start`. El script genera la configuración antes de iniciar Angular. Abre la URL que imprima la terminal, entra con la cuenta de prueba, consulta las existencias y registra un ajuste. Al volver al inventario debe verse la cantidad actualizada. Para verificar solo la compilación, ejecuta `npm run build`.
+
 ## Tech Stack
 
 - Angular (standalone components) + Angular Router
